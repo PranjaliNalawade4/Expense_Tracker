@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Pizza",
+        "category": "Food",
+        "amount": 250.0,
+        "date": "14-06-2026"
+    },
+    {
+        "name": "Stay",
+        "category": "Hotel",
+        "amount": 1000.0,
+        "date": "14-06-2026"
+    },
+    {
+        "name": "Burger",
+        "category": "Food",
+        "amount": 100.0,
+        "date": "14-06-2026"
+    }
+]
